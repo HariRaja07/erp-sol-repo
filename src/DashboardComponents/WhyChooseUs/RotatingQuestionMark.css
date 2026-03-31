@@ -1,0 +1,25 @@
+/* src/components/RotatingQuestionMark.css */
+
+.question-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;  /* Center the question mark vertically and horizontally */
+  }
+  
+  .question-mark {
+    font-size: 5rem;  /* Adjust size of the question mark */
+    font-weight: bold;
+    color: #4A90E2;  /* Change the color as needed */
+    animation: rotateInfinite 3s linear infinite;  /* Rotate infinitely */
+  }
+  
+  @keyframes rotateInfinite {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(90deg);
+    }
+  }
+  

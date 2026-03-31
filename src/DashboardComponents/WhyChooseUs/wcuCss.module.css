@@ -1,0 +1,545 @@
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
+
+
+.container {
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    background-color: rgb(33, 1, 32);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.125);  
+    padding: 38px;  
+    filter: drop-shadow(0 30px 10px rgba(0,0,0,0.125));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+    text-align: center;
+    z-index: 2;
+    
+  }
+
+  .wrapper {
+    width: 100%;
+    height: 100%;
+    
+  }
+
+  .banner-image {
+    
+    background-position: center;
+    background-size: cover;
+    height: 300px;
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255, 0.255);
+    z-index: 2;
+    position: relative;
+
+  }
+
+  h1{
+  font-family: 'Righteous', sans-serif;
+  color: rgba(255,255,255,0.98);
+  text-transform: uppercase;
+  font-size: 2.4rem;
+}
+
+.area1 {
+  background: #000000;
+  width: 100%;
+  height: 100%;
+  position: absolute; /* Make sure the area1 is positioned correctly */
+  top: 0;
+  left: 0;
+  z-index: 1; /* Make sure it's behind the content but above the background */
+}
+
+.circles1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1; /* Ensure it's in the background */
+}
+
+.circles1 li {
+  position: absolute;
+  display: block;
+  list-style: none;
+  background: rgba(157, 127, 6, 0.472);
+  animation: animate 25s linear infinite;
+  bottom: -150px;
+  border-radius: 50%;
+}
+
+.circles1 li:nth-child(1) {
+  left: 25%;
+  width: 80px;
+  height: 80px;
+  animation-delay: 0s;
+}
+
+.circles1 li:nth-child(2) {
+  left: 10%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 2s;
+  animation-duration: 12s;
+}
+
+.circles1 li:nth-child(3) {
+  left: 70%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 4s;
+}
+
+.circles1 li:nth-child(4) {
+  left: 40%;
+  width: 60px;
+  height: 60px;
+  animation-delay: 0s;
+  animation-duration: 18s;
+}
+
+.circles1 li:nth-child(5) {
+  left: 65%;
+  width: 20px;
+  height: 20px;
+  animation-delay: 0s;
+}
+
+.circles1 li:nth-child(6) {
+  left: 75%;
+  width: 110px;
+  height: 110px;
+  animation-delay: 3s;
+}
+
+.circles1 li:nth-child(7) {
+  left: 35%;
+  width: 150px;
+  height: 150px;
+  animation-delay: 7s;
+}
+
+.circles1 li:nth-child(8) {
+  left: 50%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 15s;
+  animation-duration: 45s;
+}
+
+.circles1 li:nth-child(9) {
+  left: 20%;
+  width: 15px;
+  height: 15px;
+  animation-delay: 2s;
+  animation-duration: 35s;
+}
+
+.circles1 li:nth-child(10) {
+  left: 85%;
+  width: 150px;
+  height: 150px;
+  animation-delay: 0s;
+  animation-duration: 11s;
+}
+
+@keyframes animate {
+  0% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+      border-radius: 0;
+  }
+
+  100% {
+      transform: translateY(-1000px) rotate(720deg);
+      opacity: 0;
+      border-radius: 50%;
+  }
+}
+
+
+body {
+  --background-color: #18181B;
+  --text-color: #A1A1AA;
+
+  --card-background-color: rgba(255, 255, 255, .015);
+  --card-border-color: #1e1e1e;
+  --card-box-shadow-1: rgba(0, 0, 0, 0.05);
+  --card-box-shadow-1-y: 3px;
+  --card-box-shadow-1-blur: 6px;
+  --card-box-shadow-2: rgba(0, 0, 0, 0.1);
+  --card-box-shadow-2-y: 8px;
+  --card-box-shadow-2-blur: 15px;
+  --card-label-color: #FFFFFF;
+  --card-icon-color: #D4D4D8;
+  --card-icon-background-color: rgba(255, 255, 255, 0.08);
+  --card-icon-border-color: rgba(255, 255, 255, 0.12);
+  --card-shine-opacity: .1;
+  --card-shine-gradient: conic-gradient(from 205deg at 50% 50%, rgba(16, 185, 129, 0) 0deg, #10B981 25deg, rgba(52, 211, 153, 0.18) 295deg, rgba(16, 185, 129, 0) 360deg);
+  --card-line-color: #2A2B2C;
+  --card-tile-color: rgba(16, 185, 129, 0.05);
+
+  --card-hover-border-color: rgba(255, 255, 255, 0.2);
+  --card-hover-box-shadow-1: rgba(0, 0, 0, 0.04);
+  --card-hover-box-shadow-1-y: 5px;
+  --card-hover-box-shadow-1-blur: 10px;
+  --card-hover-box-shadow-2: rgba(0, 0, 0, 0.3);
+  --card-hover-box-shadow-2-y: 15px;
+  --card-hover-box-shadow-2-blur: 25px;
+  --card-hover-icon-color: #34D399;
+  --card-hover-icon-background-color: rgba(52, 211, 153, 0.1);
+  --card-hover-icon-border-color: rgba(52, 211, 153, 0.2);
+
+  --blur-opacity: .01;
+}
+
+.card {
+  background-color: var(--background-color);
+  box-shadow: 0px var(--card-box-shadow-1-y) var(--card-box-shadow-1-blur) var(--card-box-shadow-1), 0px var(--card-box-shadow-2-y) var(--card-box-shadow-2-blur) var(--card-box-shadow-2), 0 0 0 1px var(--card-border-color);
+  padding: 36px 16px 16px 16px;
+  border-radius: 15px;
+  cursor: pointer;
+  position: relative;
+  transition: box-shadow .25s;
+  z-index:1;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 15px;
+  background-color: var(--card-background-color);
+}
+
+.card .icon {
+  z-index: 3;
+  position: relative;
+  display: table;
+  padding: 8px;
+}
+
+.card .icon::after {
+  content: '';
+  position: absolute;
+  inset: 4.5px;
+  border-radius: 50%;
+  background-color: var(--card-icon-background-color);
+  border: 1px solid var(--card-icon-border-color);
+  backdrop-filter: blur(2px);
+  transition: background-color .25s, border-color .25s;
+}
+
+.card svg {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 30px;
+  height: 30px;
+  transform: translateZ(0);
+  color: var(--card-icon-color);
+  transition: color .25s;
+}
+
+.card h4 {
+  z-index: 3;
+  position: relative;
+  margin: 12px 0 4px 0;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 2;
+  color: var(--card-label-color);
+}
+
+.card p {
+  z-index: 3;
+  position: relative;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-color);
+}
+
+.card .shine {
+  border-radius: inherit;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity .5s;
+}
+
+.card .shine::before {
+  content: '';
+  width: 150%;
+  padding-bottom: 150%;
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  bottom: 55%;
+  filter: blur(35px);
+  opacity: var(--card-shine-opacity);
+  transform: translateX(-50%);
+  background-image: var(--card-shine-gradient);
+}
+
+.card .background {
+  border-radius: inherit;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  -webkit-mask-image: radial-gradient(circle at 60% 5%, black 0%, black 15%, transparent 60%);
+  mask-image: radial-gradient(circle at 60% 5%, black 0%, black 15%, transparent 60%);
+}
+
+.card .background .tiles {
+  opacity: 0;
+  transition: opacity .25s;
+}
+
+.card .background .tiles .tile {
+  position: absolute;
+  background-color: rgba(157, 127, 6, 0.143);
+  animation-duration: 8s;
+  animation-iteration-count: infinite;
+  opacity: 0;
+}
+
+.card .background .tiles .tile.tile-4,
+.card .background .tiles .tile.tile-6,
+.card .background .tiles .tile.tile-10 {
+  animation-delay: -2s;
+}
+
+.card .background .tiles .tile.tile-3,
+.card .background .tiles .tile.tile-5,
+.card .background .tiles .tile.tile-8 {
+  animation-delay: -4s;
+}
+
+.card .background .tiles .tile.tile-2,
+.card .background .tiles .tile.tile-9 {
+  animation-delay: -6s;
+}
+
+.card .background .tiles .tile.tile-1 {
+  top: 0;
+  left: 0;
+  width: 22.5%;
+  height: 10%;
+  /*animation: tile 2s infinite linear;*/
+}
+
+.card .background .tiles .tile.tile-2 {
+  top: 0;
+  left: 22.5%;
+  width: 27.5%;
+  height: 10%;
+  
+}
+
+.card .background .tiles .tile.tile-3 {
+  top: 0;
+  left: 50%;
+  width: 27.5%;
+  height: 10%;
+  }
+
+.card .background .tiles .tile.tile-4 {
+  top: 0;
+        left: 77.5%;
+        height: 10%;
+        width: 22.5%;
+  animation: tile 5s infinite linear;
+}
+
+.card .background .tiles .tile.tile-5 {
+  top: 10%;
+        left: 0;
+        height: 22.5%;
+        width: 22.5%;
+  animation: tile 6s infinite linear;
+}
+
+.card .background .tiles .tile.tile-6 {
+  top: 10%;
+        left: 22.5%;
+        height: 22.5%;
+        width: 27.5%;
+  animation: tile 7s infinite linear;
+}
+
+.card .background .tiles .tile.tile-7 {
+  top: 10%;
+        left: 50%;
+        height: 22.5%;
+        width: 27.5%;
+  animation: tile 8s infinite linear;
+}
+
+.card .background .tiles .tile.tile-8 {
+  top: 10%;
+        left: 77.5%;
+        height: 22.5%;
+        width: 22.5%;
+  animation: tile 9s infinite linear;
+}
+
+.card .background .tiles .tile.tile-9 {
+  top: 32.5%;
+        left: 50%;
+        height: 22.5%;
+        width: 27.5%;
+  animation: tile 10s infinite linear;
+}
+
+.card .background .tiles .tile.tile-10 {
+  top: 32.5%;
+        left: 77.5%;
+        height: 22.5%;
+        width: 22.5%;
+  animation: tile 11s infinite linear;
+}
+
+@keyframes tile {
+  0%,
+  12.5%,
+  100% {
+      opacity: 1;
+      /*transform: scale(0);*/
+  }
+  25%,
+  82.5% {
+      opacity: 0;
+      /*transform: scale(1);*/
+  }
+}
+
+.line {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity .35s;
+}
+
+.line::before,
+.line::after {
+  content: '';
+  position: absolute;
+  background-color: rgba(80, 64, 2, 0.472);
+  transition: transform .35s;
+}
+
+.line::before {
+  left: 0;
+  right: 0;
+  height: 1px;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+.line::after {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  transform-origin: 50% 0;
+  transform: scaleY(0);
+}
+
+.line.line-1::before {
+  top: 10%;
+}
+
+.line.line-1::after {
+  left: 22.5%;
+}
+
+.line.line-1::before,
+.line.line-1::after {
+  transition-delay: .3s;
+}
+
+.line.line-2::before {
+  top: 32.5%;
+}
+
+.line.line-2::after {
+  left: 50%;
+}
+
+.line.line-2::before,
+.line.line-2::after {
+  transition-delay: .15s;
+}
+
+.line.line-3::before {
+  top: 55%;
+}
+
+.line.line-3::after {
+  right: 22.5%;
+}
+
+.card:hover .line {
+  opacity: 1; /* Make lines visible on hover */
+  transition-duration: .15s;
+}
+
+.card:hover .line::before{
+  transform: scaleX(1);
+}
+.card:hover .line::after {
+  transform: scaleY(1); /* Animate lines to their full scale */
+}
+
+.card:hover .line.line-1::before,
+.card:hover .line.line-1::after {
+  transition-delay: .0s;
+}
+
+.card:hover .line.line-2::before,
+.card:hover .line.line-2::after {
+  transition-delay: .15s;
+}
+
+.card:hover .line.line-3::before,
+.card:hover .line.line-3::after {
+  transition-delay: .3s;
+}
+
+.card:hover {
+  box-shadow: 0px 3px 6px var(--card-hover-box-shadow-1), 0px var(--card-hover-box-shadow-2-y) var(--card-hover-box-shadow-2-blur) var(--card-hover-box-shadow-2), 0 0 0 1px var(--card-hover-border-color);
+}
+
+.card:hover .icon::after {
+  background-color: var(--card-hover-icon-background-color);
+  border-color: var(--card-hover-icon-border-color);
+}
+
+.card:hover svg {
+  color: var(--card-hover-icon-color);
+}
+
+.card:hover .shine {
+  opacity: var(--card-shine-opacity);
+}
+
+.card:hover .background .tiles {
+  transition-delay: .25s;
+  opacity: 1;
+}
+
+.card:hover .background .tiles .tile {
+  opacity: 1;
+  animation-name: tile;
+}
+
+

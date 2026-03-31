@@ -1,0 +1,21 @@
+.dummy {
+	--background-color: linear-gradient(-45deg, #000000, #04012c, #001d0d, #180128, #1d0101, #000000);
+	background: 
+	  linear-gradient(to bottom, #000000 0%, #000000 10%, transparent 20%, transparent 80%, #000000 90%, #000000 100%),
+	  var(--background-color);
+	background-size: 100% 100%;
+	animation: gradient 15s ease infinite;
+  }
+  
+  @keyframes gradient {
+	0% {
+	  background-position: 0% 0%;
+	}
+	50% {
+	  background-position: 100% 100%;
+	}
+	100% {
+	  background-position: 0% 0%;
+	}
+  }
+  
